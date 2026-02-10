@@ -1,0 +1,108 @@
+{"frames": {
+
+"campfire1-2.png":
+{
+	"frame": {"x":356,"y":0,"w":73,"h":91},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":73,"h":91},
+	"sourceSize": {"w":73,"h":91}
+},
+"campfire1-3.png":
+{
+	"frame": {"x":285,"y":0,"w":71,"h":93},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":71,"h":93},
+	"sourceSize": {"w":71,"h":93}
+},
+"campfire2-0.png":
+{
+	"frame": {"x":216,"y":0,"w":69,"h":105},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":69,"h":105},
+	"sourceSize": {"w":69,"h":105}
+},
+"crate3-1.png":
+{
+	"frame": {"x":0,"y":0,"w":36,"h":44},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":36,"h":44},
+	"sourceSize": {"w":36,"h":44}
+},
+"crate3-2.png":
+{
+	"frame": {"x":36,"y":0,"w":36,"h":45},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":36,"h":45},
+	"sourceSize": {"w":36,"h":45}
+},
+"crate3-3.png":
+{
+	"frame": {"x":72,"y":0,"w":37,"h":46},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":37,"h":46},
+	"sourceSize": {"w":37,"h":46}
+},
+"house1-green1.png":
+{
+	"frame": {"x":303,"y":117,"w":363,"h":332},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":363,"h":332},
+	"sourceSize": {"w":363,"h":332}
+},
+"house1-green2.png":
+{
+	"frame": {"x":0,"y":117,"w":303,"h":389},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":303,"h":389},
+	"sourceSize": {"w":303,"h":389}
+},
+"house1-green3.png":
+{
+	"frame": {"x":0,"y":506,"w":363,"h":294},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":363,"h":294},
+	"sourceSize": {"w":363,"h":294}
+},
+"Latern1-0.png":
+{
+	"frame": {"x":162,"y":0,"w":54,"h":117},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":54,"h":117},
+	"sourceSize": {"w":54,"h":117}
+},
+"Latern1-1.png":
+{
+	"frame": {"x":109,"y":0,"w":53,"h":117},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":53,"h":117},
+	"sourceSize": {"w":53,"h":117}
+},
+"lumberjackTrees1-2.png":
+{
+	"frame": {"x":429,"y":0,"w":99,"h":81},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":99,"h":81},
+	"sourceSize": {"w":99,"h":81}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "newTiles.png",
+	"format": "RGBA8888",
+	"size": {"w":800,"h":800},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:4df890b9b04a554f043575414a149dfc:b5f02dd3ac9e487465d6b3346be32347:6011733b340a68c507eb50b4cdbe3290$"
+}
+}
